@@ -1,6 +1,6 @@
 {
   "name": "@kherajsuthar/email-template-editor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "author": "Kheraj Suthar",
   "description": "Lightweight, VS Code-styled HTML email template editor with live desktop/mobile preview, email-client linter, and modern built-in templates for React, Next.js, and Electron.",
