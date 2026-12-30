@@ -412,6 +412,121 @@ export const BUILTIN_EMAIL_TEMPLATES = [
 </body>
 </html>`,
     },
+    {
+        id: "marketing_promo",
+        name: "Marketing & Promotional Campaign",
+        category: "Marketing",
+        subject: "Special Offer from {{BRAND_NAME}} — Upgrade Today!",
+        isHtml: true,
+        body: `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketing Offer</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:#0f172a;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f1f5f9;padding:32px 16px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #e2e8f0;">
+          <tr>
+            <td style="padding:28px 32px;background:linear-gradient(135deg,#0d6efd,#0b5ed7);text-align:center;">
+              <img src="{{LOGO_URL}}" alt="{{BRAND_NAME}}" width="42" height="42" style="display:inline-block;border-radius:10px;vertical-align:middle;" />
+              <div style="margin-top:12px;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#dbeafe;">Limited Time Offer</div>
+              <h1 style="margin:6px 0 0;font-size:24px;font-weight:800;color:#ffffff;">Unlock Premium Benefits</h1>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:32px;">
+              <p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#334155;">Hello {{NAME}},</p>
+              <p style="margin:0 0 20px;font-size:15px;line-height:1.6;color:#475569;">
+                Upgrade your {{BRAND_NAME}} experience with priority visibility, instant alerts, and exclusive member benefits.
+              </p>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;margin-bottom:22px;">
+                <tr>
+                  <td style="padding:18px 20px;font-size:14px;line-height:1.7;color:#1e3a8a;">
+                    <strong>What&apos;s Included:</strong><br />
+                    ✓ Priority profile &amp; verified badge<br />
+                    ✓ Instant notifications &amp; direct access<br />
+                    ✓ Dedicated priority support
+                  </td>
+                </tr>
+              </table>
+              <table role="presentation" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td style="background-color:#0d6efd;border-radius:10px;">
+                    <a href="{{CTA_URL}}" style="display:inline-block;padding:12px 26px;font-size:14px;font-weight:700;color:#ffffff;text-decoration:none;">Explore Plans Now</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:18px 32px;background-color:#f8fafc;border-top:1px solid #e2e8f0;text-align:center;font-size:12px;color:#64748b;">
+              © {{YEAR}} {{BRAND_NAME}}. All rights reserved.
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>`,
+    },
+    {
+        id: "notice_announcement",
+        name: "Important Notice & Announcement",
+        category: "Notice",
+        subject: "Important Notice from {{BRAND_NAME}}",
+        isHtml: true,
+        body: `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Platform Notice</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:#0f172a;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f1f5f9;padding:32px 16px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:16px;overflow:hidden;border:1px solid #e2e8f0;">
+          <tr>
+            <td style="padding:22px 32px;background-color:#0f172a;">
+              <img src="{{LOGO_URL}}" alt="{{BRAND_NAME}}" width="34" height="34" style="display:inline-block;border-radius:8px;vertical-align:middle;" />
+              <span style="display:inline-block;margin-left:10px;font-size:18px;font-weight:700;color:#ffffff;vertical-align:middle;">{{BRAND_NAME}}</span>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:30px 32px;">
+              <span style="display:inline-block;padding:4px 10px;background-color:#fef3c7;color:#92400e;font-size:11px;font-weight:700;border-radius:999px;text-transform:uppercase;letter-spacing:0.6px;">Official Notice</span>
+              <h1 style="margin:14px 0 10px;font-size:21px;color:#0f172a;">Important Account &amp; Platform Update</h1>
+              <p style="margin:0 0 16px;font-size:15px;line-height:1.6;color:#475569;">
+                Hello {{NAME}}, we are writing to inform you about an important update on {{BRAND_NAME}}.
+              </p>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f8fafc;border-left:4px solid #0d6efd;border-radius:8px;margin-bottom:22px;">
+                <tr>
+                  <td style="padding:14px 18px;font-size:14px;line-height:1.6;color:#334155;">
+                    Please review the latest updates in your dashboard to ensure uninterrupted access to all features.
+                  </td>
+                </tr>
+              </table>
+              <a href="{{CTA_URL}}" style="display:inline-block;padding:11px 22px;background-color:#0f172a;color:#ffffff;font-size:13px;font-weight:600;text-decoration:none;border-radius:10px;">View Details</a>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:18px 32px;background-color:#f8fafc;border-top:1px solid #e2e8f0;text-align:center;font-size:12px;color:#64748b;">
+              © {{YEAR}} {{BRAND_NAME}} • Official Communication
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>`,
+    },
 ];
 export function renderTemplateWithVariables(template, values) {
     return String(template || "").replace(/\{\{([A-Za-z0-9_.]+)\}\}|\{([A-Za-z0-9_.]+)\}/g, (full, k1, k2) => {
